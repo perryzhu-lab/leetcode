@@ -14,7 +14,7 @@
 - **编程语言：** Python 3
 - **学习内容：** 数据结构与算法
 - **题目来源：** [LeetCode 热题 100](https://leetcode.cn/studyplan/top-100-liked/)
-- **代码命名：** `p题号.py`，例如 `p105.py`
+- **代码命名：** `p题号.py`
 
 ## 专题目录
 
