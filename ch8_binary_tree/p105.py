@@ -16,6 +16,7 @@ class Solution:
         root = TreeNode(preorder[0])
 
         # 3. 划分中序遍历
+
         idx = inorder.index(root.val)
         inorder_left = inorder[:idx]
         inorder_right = inorder[idx + 1 :]
